@@ -104,14 +104,14 @@ dependencies = [
 
 [[package]]
 name = "ccxt"
-version = "4.5.93"
+version = "4.5.94"
 dependencies = [
  "ccxt-base",
 ]
 
 [[package]]
 name = "ccxt-base"
-version = "4.5.93"
+version = "4.5.94"
 dependencies = [
  "ccxt-common",
  "futures",
@@ -122,7 +122,7 @@ dependencies = [
 
 [[package]]
 name = "ccxt-common"
-version = "4.5.93"
+version = "4.5.94"
 dependencies = [
  "base64",
  "chrono",
@@ -149,14 +149,14 @@ dependencies = [
 
 [[package]]
 name = "ccxt-prediction"
-version = "4.5.93"
+version = "4.5.94"
 dependencies = [
  "ccxt-base",
 ]
 
 [[package]]
 name = "ccxt-pro"
-version = "4.5.93"
+version = "4.5.94"
 dependencies = [
  "ccxt-base",
  "futures",
@@ -1331,9 +1331,9 @@ dependencies = [
 
 [[package]]
 name = "rustls"
-version = "0.23.46"
+version = "0.23.48"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "48e13bd8c0e9365c43cfa5c9e8f9ad49d3c8444926c9aac819e0e4dc503c8fdf"
+checksum = "86c8de8f13bac4bb046743409c751e2343621c0293a805c143ede57c5c95c3f8"
 dependencies = [
  "once_cell",
  "ring",
